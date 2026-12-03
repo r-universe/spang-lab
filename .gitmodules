@@ -8,6 +8,6 @@
 [submodule "mdrb"]
 	path = mdrb
 	url = https://github.com/spang-lab/mdrb
-[submodule "metabodecon"]
-	path = metabodecon
-	url = https://github.com/spang-lab/metabodecon
+[submodule "metabodeconplus"]
+	path = metabodeconplus
+	url = https://github.com/spang-lab/metabodeconplus
